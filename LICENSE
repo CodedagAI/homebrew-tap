@@ -1,0 +1,12 @@
+CodeDAG CLI
+Copyright (c) Zillion AI LLC. All rights reserved.
+
+The CodeDAG CLI is proprietary software of Zillion AI LLC and is not open source.
+You may install and use it only under the CodeDAG Terms of Service,
+https://codedag.com/terms (see "Intellectual property"). No other rights are granted.
+
+The CodeDAG CLI program includes third-party components under their own licenses,
+listed in THIRD_PARTY_NOTICES.txt, which is distributed with the program.
+
+The Homebrew formula files in this repository are part of the distribution of the
+CodeDAG CLI and are licensed under the same terms.
