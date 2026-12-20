@@ -5,23 +5,23 @@ class Codedag < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/CodedagAI/codedag-home/releases/download/v0.1.1/codedag-darwin-arm64.tar.gz"
-      sha256 "007e2a6c892960e7486c7af10e815e5a09eeaa6b5fe8c5c853ba5b808df30f78"
+      url "https://github.com/CodedagAI/codedag-home/releases/download/v0.1.2/codedag-darwin-arm64.tar.gz"
+      sha256 "184cabbe0331de83b42d7c667d9c3725c704c03850fdb594fb8d00ec4e575ccf"
     end
     on_intel do
-      url "https://github.com/CodedagAI/codedag-home/releases/download/v0.1.1/codedag-darwin-x64.tar.gz"
-      sha256 "1e7a0e7a4f1189aca0290cdf3978409072ba794a68e7b8da6b0f5514bf1232df"
+      url "https://github.com/CodedagAI/codedag-home/releases/download/v0.1.2/codedag-darwin-x64.tar.gz"
+      sha256 "77496506413386ae6f40d79307b1e7bdb85ccee4e0338b6a632df204969b43ca"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CodedagAI/codedag-home/releases/download/v0.1.1/codedag-linux-arm64.tar.gz"
-      sha256 "63f3d1cec656e126ee50508a79aaf3dfb7b672116454dd1ed7cff7da54062a9a"
+      url "https://github.com/CodedagAI/codedag-home/releases/download/v0.1.2/codedag-linux-arm64.tar.gz"
+      sha256 "e88dcec07f0197766a6f4ab61d5ece7086186ba1eb2aab7109f4655fde3f2615"
     end
     on_intel do
-      url "https://github.com/CodedagAI/codedag-home/releases/download/v0.1.1/codedag-linux-x64.tar.gz"
-      sha256 "cb6c56d24d9faf1be3b95996b25b30ee8c57a3a4c3b34dde821a26fb5fc61a92"
+      url "https://github.com/CodedagAI/codedag-home/releases/download/v0.1.2/codedag-linux-x64.tar.gz"
+      sha256 "90ee5feb802982e0d6dd0e1e07e5817967a16a21da5dde6606da8dbb687fac60"
     end
   end
 
@@ -36,10 +36,10 @@ class Codedag < Formula
   test do
     assert_equal version.to_s, shell_output("#{bin}/codedag --version").strip
     program_sha256 = {
-      "darwin-arm64" => "136f2c20a633b2575d960bd18007c924e75dd72008f6a64a7d6d43ec2162a191",
-      "darwin-x64"   => "976858680a3389f4217ffcbbbb3b1360dd0421486ca3702a3d87e9eb60ac7c11",
-      "linux-x64"    => "5268f1e5e62046b64ee4d7bbdaaccf4e2172f8272a5da6bf5001772395217f2b",
-      "linux-arm64"  => "c364494a685746aaa5a6ef827e5df8ec1791e58f131da9ee1f7058b52b631bcc",
+      "darwin-arm64" => "b11a4a69f38be06fec4591045d00debec3c71f4f97233b514070d8a74c35816b",
+      "darwin-x64"   => "3cea95097d0432fd1461853c66c152b4d6076ca7e0045375f7c8857718b4bc3c",
+      "linux-x64"    => "888b1272c6acd3b607191f2ad9481bcf3e5c9759ba8082550d0eb4ebcd25247f",
+      "linux-arm64"  => "3365045187eb883b300fea78c1a837ca68f137511559aad0b5a9d87705e01749",
     }
     platform = "#{OS.mac? ? "darwin" : "linux"}-#{Hardware::CPU.arm? ? "arm64" : "x64"}"
     assert_equal program_sha256.fetch(platform), Digest::SHA256.file(bin/"codedag").hexdigest
